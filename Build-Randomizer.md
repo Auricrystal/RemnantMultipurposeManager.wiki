@@ -2,9 +2,9 @@
 ![Randomizer](https://github.com/Auricrystal/RemnantBuildRandomizer/blob/master/RMMTUT/RandBuildScreen.png)  
 This is the original utility of the app for awhile before other features were added, the only thing of importance here is the "Reroll Build" button.  
 
-Pressing it will by default randomly generate a build **Only** using gear you already obtained for that [Character](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Character-Selection#character-info).  
+Pressing it will by default randomly generate a build **Only** using gear you already obtained for that [Character](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Character-Selection#character-info) and using items that are not [Blacklisted](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Blacklist) **OR** it will display one of the builds created in the [Build Maker](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Build-Maker) (doesn't have checks for missing/blacklisted items).  
 
-Right clicking the build code (the long string of numbers) at the top right allows you to copy the code to either paste into the build menu or share it with friends to include in their Build menu.  
+Right clicking the build code (the long string of numbers) at the top right allows you to copy the code to either paste into the [Build Maker](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Build-Maker) or share it with friends to include in their Build Maker.  
 
 ![OptionsMenu](https://github.com/Auricrystal/RemnantBuildRandomizer/blob/master/RMMTUT/OptionsMenuList.png)  
 Choosing "Copy Build To Clipboard" saves a png of the currently displayed build for you to paste to other places like discord.
