@@ -13,5 +13,4 @@ Additionally you can use the Blacklist page to specify gear you don't want to ro
 ## Hidden Features
 if you roll [White Rose](https://remnantfromtheashes.wiki.fextralife.com/White+Rose) each Firearm has a 50% chance to be removed to prevent a wasted slot.  
 if you roll [Daredevil's Charm](https://remnantfromtheashes.wiki.fextralife.com/Daredevil's+Charm) each Armor piece has a 50% chance to be removed to prevent a wasted slot.  
-if you roll [Ring Of The Unclean](https://remnantfromtheashes.wiki.fextralife.com/Ring+of+the+Unclean) your Melee has a 50% chance to be removed to prevent a wasted slot.  
-if you roll [Five Fingered Ring](https://remnantfromtheashes.wiki.fextralife.com/Five+Fingered+Ring) your Melee has a 50% chance to be removed to prevent a wasted slot. 
+if you roll [Ring Of The Unclean](https://remnantfromtheashes.wiki.fextralife.com/Ring+of+the+Unclean) or [Five Fingered Ring](https://remnantfromtheashes.wiki.fextralife.com/Five+Fingered+Ring) your Melee has a 50% chance to be removed to prevent a wasted slot.  
