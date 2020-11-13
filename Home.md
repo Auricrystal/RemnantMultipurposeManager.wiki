@@ -3,6 +3,11 @@
 2. Download the stand-alone exe file (Don't download the zips), and place it anywhere you want (the exe generates the files it needs automatically).
 3. Run the exe.
 
+## Task Bar info
+![TaskBar](https://github.com/Auricrystal/RemnantBuildRandomizer/blob/master/RMMTUT/OptionsMenuList.png)
+The symbol at the top left is the Update Icon, when it is a gray diamond you are on the current version, when it has red arrows down you are on an older version and an update is advised and if it is a green up arrow you are on a beta version.
+
+
 ## Help Links
 [Issues](https://github.com/Auricrystal/RemnantBuildRandomizer/issues) if your having issues with the app or want to suggest a feature (plz be reasonable).  
 [Character Selection](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Character-Selection) For info about the drop down boxes at the top.  
