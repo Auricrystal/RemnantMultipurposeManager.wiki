@@ -4,7 +4,7 @@
 3. Run the exe.
 
 ## Task Bar Info
-![TaskBar](https://github.com/Auricrystal/RemnantBuildRandomizer/blob/master/RMMTUT/OptionsMenuList.png)
+![TaskBar](https://github.com/Auricrystal/RemnantBuildRandomizer/blob/master/RMMTUT/OptionsMenuList.png)  
 The symbol at the top left is the Update Icon, when it is a gray diamond you are on the current version, when it has red arrows down you are on an older version and an update is advised and if it is a green up arrow you are on a beta version.
 
 
