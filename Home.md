@@ -1,2 +1,5 @@
-Welcome to the RemnantBuildRandomizer wiki!  
-Go to [Main](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/main) to get started!
+# How to Install
+1. Check for the latest version at [releases](https://github.com/Auricrystal/RemnantBuildRandomizer/releases/latest).
+2. Download the stand-alone exe file (Don't download the zips), and place it anywhere you want (the exe generates the files it needs automatically).
+3. Run the exe.
+## Page Links
