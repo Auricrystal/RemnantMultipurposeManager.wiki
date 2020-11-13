@@ -4,4 +4,5 @@
 3. Run the exe.
 
 ## Page Links
-[Character Selection](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Character-Selection) For info about the drop down boxes at the top.
+[Character Selection](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Character-Selection) For info about the drop down boxes at the top.  
+[Build Randomizer](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Build-Randomizer) For info about the randomizer page.  
