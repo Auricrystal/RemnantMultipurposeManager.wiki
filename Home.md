@@ -9,3 +9,4 @@
 [Build Randomizer](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Build-Randomizer) For info about the randomizer page.  
 [Blacklist](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Blacklist) For info the Blacklist page.  
 [Build Maker](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Build-Maker) For info on the Build Maker tab.
+[Checkpoint Manager](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Checkpoint-Manager) For info on Boss checkpoint loading/manipulating.
