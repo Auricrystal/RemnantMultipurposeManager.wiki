@@ -15,3 +15,4 @@ The symbol at the top left is the Update Icon, when it is a gray diamond you are
 [Blacklist](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Blacklist) For info the Blacklist page.  
 [Build Maker](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Build-Maker) For info on the Build Maker tab.  
 [Checkpoint Manager](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Checkpoint-Manager) For info on Boss checkpoint loading/manipulating.  
+[Submitting Saves](https://github.com/Auricrystal/RemnantBuildRandomizer/wiki/Submitting-Saves) to help me out with collecting more saves for the program.
