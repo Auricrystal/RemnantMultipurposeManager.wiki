@@ -11,5 +11,5 @@ Your final file name should look like `Scourge_Regenerator.sav` or `Shatter&Shad
 
 Finally you can send the file to me on Discord AuriCrystal#4437, you can send them one by one or in a zip, whatever works for you and I will add them to the main program within a few days. 
 
-you can also navigate to "Other Saves" and right click the list to add the file as a permanent choice for yourself.
+You can also navigate to "Other Saves" and right click the list to add the file as a permanent choice for yourself.
  
