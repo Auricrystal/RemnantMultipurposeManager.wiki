@@ -23,5 +23,6 @@ You can search for specific saves by using the text bar underneath the save list
 This is where you can save custom checkpoints for your own personal usage, by right clicking the list and clicking "Add Files" you can navigate to wherever your chosen save files are, most likely in your savedgames folder to choose your current checkpoint.  
 After adding you can double click on the Name and Modifiers to change the name of the file.  
 
-These added files are found in a folder called "Misc Saves" in the RBR folder which you can access by clicking "Data Folder" in the View menu at the top of the program.
+These added files are found in a folder called "Misc Saves" in the RBR folder which you can access by clicking "Data Folder" in the View menu at the top of the program.  
+
 ![view](https://github.com/Auricrystal/RemnantBuildRandomizer/blob/master/RMMTUT/ViewMenuList.png)
